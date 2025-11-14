@@ -1,4 +1,4 @@
-EY_Project
+Deepmind_project
 
 A full-stack application combining frontend and backend modules, developed as part of the EY engagement.
 
